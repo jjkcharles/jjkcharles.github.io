@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Office 3D — a dream-puzzle in first person</title>
+  <meta name="description" content="The Office, reimagined in 3D with Babylon.js: wake inside a dream office, solve four puzzles, defeat the AI Token Monster." />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="game">
+    <canvas id="renderCanvas"></canvas>
+    <div id="crosshair"></div>
+    <div id="ui-overlay"></div>
+    <div id="loading">WAKING THE DREAM…<div class="bar"><i></i></div></div>
+  </div>
+
+  <!-- Vendored engine (MIT) — the folder stays fully self-contained (see AGENTS.md) -->
+  <script src="./assets/vendor/babylon.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
